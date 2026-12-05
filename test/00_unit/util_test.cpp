@@ -87,7 +87,7 @@ TEST(CheckApiParamsTest, UtilTest)
 
 TEST(hiptensorGetVersionTest, UtilTest)
 {
-    EXPECT_EQ(hiptensorGetVersion(), 2006000);
+    EXPECT_EQ(hiptensorGetVersion(), 2007000);
 }
 
 TEST(logLevelToStringTest, UtilTest)
